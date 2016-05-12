@@ -1,6 +1,3 @@
-#### Youbot OS Tutorials
-
-# Create a simple ROS Package (catkin)
 This tutorial will walk you through the first steps of creating a catkin package that uses the Youbot Controller API.
 
 
