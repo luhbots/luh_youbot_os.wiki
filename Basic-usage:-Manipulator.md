@@ -1,3 +1,16 @@
+This tutorial will show you the basics of controlling the youbot manipulator.
+
+To use the API you can include the controller_api header (which also contains the base and gripper API) or only the youbot_arm header.
+
+```c++
+#include <luh_youbot_controller_api/controller_api.h>
+// or
+#include <luh_youbot_controller_api/youbot_arm.h>
+```
+
+
+
+
 ###Initialisation
 
 The first step is to initialise the ROS Node and to create a node handle.
