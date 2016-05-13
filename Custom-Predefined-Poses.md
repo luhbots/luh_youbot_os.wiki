@@ -1,4 +1,4 @@
-The default file for predefined poses is luh_youbot_poses/poses/poses.yaml. You should not edit this file directly, because modifications might affect other applications.
+The default file for predefined poses is luh_youbot_poses/poses/poses.yaml. **You should not edit this file directly**, because modifications might affect other applications.
 Pose files can be edited with the youBot GUI (luh_youbot_gui).
 
 The best way to use custom poses is to create your own pose file. Use the GUI to save all the poses you need and save the file e.g. in your_package/poses/poses.yaml.
