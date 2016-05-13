@@ -12,6 +12,9 @@ Arm poses can be described in the following three coordinate systems.
 
 A position in jointspace is defined by the five joint angles q1, q2, q3, q4 and q5.
 
+![](https://raw.githubusercontent.com/LUHbots/luh_youbot_os/master/luh_youbot_os/youbot_coordinates_jointspace.png) ![](https://raw.githubusercontent.com/LUHbots/luh_youbot_os/master/luh_youbot_os/jointspace_klein.png)
+
+
 Jointspace coordinates are represented by the following classes:
 ```c++
 luh_youbot_kinematics::JointPosition
@@ -22,6 +25,9 @@ luh_youbot_kinematics::JointAcceleration
 
 A position in cartesian coordinates is defined by the three translational degrees of freedom (dof) x, y and z and the two rotational dof's theta and q5. q5 is the same as in jointspace. x, y and z are defined in the frame „arm_link_0“.
 
+![](https://raw.githubusercontent.com/LUHbots/luh_youbot_os/master/luh_youbot_os/youbot_coordinates_cartesian.png)
+![](https://raw.githubusercontent.com/LUHbots/luh_youbot_os/master/luh_youbot_os/kartesisch_base_klein.png)
+
 Cartesian coordinates are represented by the following classes:
 ```c++
 luh_youbot_kinematics::CartesianPosition
@@ -31,6 +37,9 @@ luh_youbot_kinematics::CartesianAcceleration
 ####Taskspace: Cylindrical
 
 A position in cylindrical coordinates is defined by the two translational dof's r and z and the three rotational dof's q1, theta and q5. q1 and q5 are the same as in jointspace and z and theta are the same as in cartesian coordinates. r is the radius of the endeffector position measured from the axis of joint 1.
+
+![](https://raw.githubusercontent.com/LUHbots/luh_youbot_os/master/luh_youbot_os/youbot_coordinates_cylindrical.png)
+![](https://raw.githubusercontent.com/LUHbots/luh_youbot_os/master/luh_youbot_os/zylinderkoordinaten_klein.png)
 
 Cylindrical coordinates are represented by the following classes:
 ```c++
