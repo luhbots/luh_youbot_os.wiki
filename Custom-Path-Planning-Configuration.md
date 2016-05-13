@@ -48,9 +48,10 @@ FRONT_RIGHT:
   - arm_joint_3: -64.4
   - arm_joint_4: 169.6
   - arm_joint_5: 171.3
-```yaml
+```
 
 The neighbors.yaml defines neighborhood pairs and looks like this:
+
 ```yaml
 - CENTER: FRONT_LEFT
 - CENTER: FRONT_RIGHT
